@@ -1,0 +1,15 @@
+{
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "hugo server -D --cleanDestinationDir -M --disableFastRender",
+    "build": "rm -rf public/* && hugo --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "@tailwindcss/typography": "^0.5.16",
+    "prettier": "^3.6.2",
+    "prettier-plugin-go-template": "^0.0.15",
+    "tailwindcss": "^4.1.11"
+  }
+}

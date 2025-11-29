@@ -1,0 +1,15 @@
+<!doctype html>
+<html
+  lang="{{ default .Site.Language.Lang .Site.LanguageCode }}"
+  dir="{{ default `ltr` .Site.Language.LanguageDirection }}"
+>
+  <body>
+    {{- template "main" . -}}
+  </body>
+</html>
+
+{{- define "main" -}}
+  <article>
+    <main>{{ .Content }}</main>
+  </article>
+{{- end -}}
